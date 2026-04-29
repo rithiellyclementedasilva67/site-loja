@@ -1,0 +1,120 @@
+ body {
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      margin: 0;
+      padding: 0;
+    }
+
+    .topo {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 16px;
+      padding: 14px 20px;
+      background-color: #FF8C00;
+      box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+    }
+
+    .carrinho {
+      margin-left: auto;
+    }
+
+    .logo {
+      font-family: Arial, sans-serif;
+      font-size: 32px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-right: 60px;
+      text-transform: uppercase;
+      background-color: #000;
+      padding: 10px 16px;
+      border-radius: 8px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .sahur {
+      color: #fff;
+    }
+
+    .hub {
+      background-color: #FF8C00;
+      color: #000;
+      padding: 6px 12px;
+      border-radius: 4px;
+    }
+
+    .topo a {
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .topo a:hover {
+      background-color: #E07A00;
+      color: #000;
+    }
+
+    .card {
+      width: 200px;
+      background-color: #FF8C00;
+      padding: 15px;
+      margin: 0 auto 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .imagem {
+      background-color: #ddd;
+      height: 120px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .imagem img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .nome {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 5px;
+      font-family: "Arial Nova", Arial, sans-serif;
+    }
+
+    .descricao {
+      font-size: 14px;
+      color: blue;
+      margin-bottom: 10px;
+    }
+
+    .preco {
+      font-size: 16px;
+      color: green;
+      margin-bottom: 10px;
+    }
+
+    .botao {
+      background-color: blue;
+      color: white;
+      padding: 8px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .botao:hover {
+      background-color: darkblue;
+    }
